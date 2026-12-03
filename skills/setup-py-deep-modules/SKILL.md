@@ -6,10 +6,7 @@ disable-model-invocation: true
 
 # Setup Python Deep Modules
 
-Adapted from [Matt Pocock's setup-ts-deep-modules](https://github.com/mattpocock/skills/tree/main/skills/in-progress/setup-ts-deep-modules). See LICENSE-MATT-POCOCK for the upstream MIT license.
-
-- Original TypeScript skill: Copyright (c) 2026 Matt Pocock (MIT).
-- Python adaptation: Copyright (c) 2026 Dickson Neoh (Apache-2.0, see repository LICENSE). Use the codebase-design skill's vocabulary if available.
+Adapted from [Matt Pocock's setup-ts-deep-modules](https://github.com/mattpocock/skills/tree/main/skills/in-progress/setup-ts-deep-modules). See [LICENSE.md](./LICENSE.md) for licensing and attribution. Use the codebase-design skill's vocabulary if available.
 
 ## Convention
 
